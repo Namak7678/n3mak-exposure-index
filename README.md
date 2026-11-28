@@ -23,9 +23,9 @@ Rebuilt every six hours by an autonomous agent. Free to use with attribution.
 | FR | 9 | 3 | watch |
 | AU | 7 | 2 | watch |
 | PH | 7 | 2 | watch |
+| CO | 6 | 2 | watch |
 | AR | 6 | 2 | watch |
 | BR | 6 | 2 | watch |
-| CO | 6 | 2 | watch |
 | VN | 5 | 2 | watch |
 | MY | 5 | 2 | watch |
 | CH | 5 | 2 | watch |
