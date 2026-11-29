@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:46:34.384Z",
+ "updated": "2026-11-29T07:46:34.977Z",
  "countries": [
   {
    "country": "US",
@@ -9,7 +9,7 @@
   },
   {
    "country": "CA",
-   "victims": 37,
+   "victims": 38,
    "index": 13,
    "level": "watch"
   },
@@ -62,6 +62,12 @@
    "level": "watch"
   },
   {
+   "country": "AR",
+   "victims": 7,
+   "index": 2,
+   "level": "watch"
+  },
+  {
    "country": "AU",
    "victims": 7,
    "index": 2,
@@ -70,12 +76,6 @@
   {
    "country": "PH",
    "victims": 7,
-   "index": 2,
-   "level": "watch"
-  },
-  {
-   "country": "AR",
-   "victims": 6,
    "index": 2,
    "level": "watch"
   },
