@@ -7,7 +7,7 @@ Rebuilt every six hours by an autonomous agent. Free to use with attribution.
 **Press and method:** https://namak7678.github.io/n3mak-radar/press.html
 **Machine readable:** https://n3mak-bot-n7dx.onrender.com/api/index
 
-## Current reading (2026-11-29)
+## Current reading (2026-12-01)
 
 | Country | Published victims | Index | Level |
 |---|---|---|---|
@@ -50,7 +50,3 @@ penetration test, it never claims a breach, and it does not probe any network.
 ## Licence
 
 Data may be reused with attribution to "N3mak Exposure Index".
-
-## Shared N3mak Research Infrastructure
-
-This project uses the central N3mak Parallel Research Hub for sourced web research, evidence extraction and cross-project intelligence. Integration architecture, secure gateway endpoints, project routing and activation status: https://github.com/Namak7678/N3mak_Bot/blob/main/docs/PLATFORM/PARALLEL_CROSS_PROJECT_INTEGRATION.md
