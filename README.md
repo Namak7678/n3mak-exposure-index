@@ -11,26 +11,26 @@ Rebuilt every six hours by an autonomous agent. Free to use with attribution.
 
 | Country | Published victims | Index | Level |
 |---|---|---|---|
-| US | 404 | 100 | critical |
+| US | 414 | 100 | critical |
 | CA | 49 | 12 | watch |
-| DE | 35 | 9 | watch |
-| GB | 32 | 8 | watch |
-| IT | 20 | 5 | watch |
+| DE | 39 | 9 | watch |
+| GB | 34 | 8 | watch |
+| IT | 21 | 5 | watch |
 | IN | 20 | 5 | watch |
-| ES | 17 | 4 | watch |
+| ES | 18 | 4 | watch |
+| BR | 16 | 4 | watch |
 | MX | 14 | 3 | watch |
 | JP | 13 | 3 | watch |
+| CH | 11 | 3 | watch |
 | FR | 10 | 2 | watch |
-| BR | 10 | 2 | watch |
-| CH | 9 | 2 | watch |
+| AU | 10 | 2 | watch |
+| AR | 8 | 2 | watch |
 | PH | 8 | 2 | watch |
-| AU | 8 | 2 | watch |
 | CO | 7 | 2 | watch |
-| AR | 7 | 2 | watch |
-| MY | 6 | 1 | watch |
-| SG | 6 | 1 | watch |
-| AE | 6 | 1 | watch |
 | ID | 6 | 1 | watch |
+| SG | 6 | 1 | watch |
+| MY | 6 | 1 | watch |
+| TH | 6 | 1 | watch |
 
 The index scales the country with the largest share of published victims in the window to 100.
 
