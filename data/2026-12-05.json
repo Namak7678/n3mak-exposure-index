@@ -1,0 +1,365 @@
+{
+ "updated": "2026-12-05T02:50:05.000Z",
+ "countries": [
+  {
+   "country": "US",
+   "victims": 416,
+   "index": 100,
+   "level": "critical"
+  },
+  {
+   "country": "CA",
+   "victims": 49,
+   "index": 12,
+   "level": "watch"
+  },
+  {
+   "country": "DE",
+   "victims": 39,
+   "index": 9,
+   "level": "watch"
+  },
+  {
+   "country": "GB",
+   "victims": 34,
+   "index": 8,
+   "level": "watch"
+  },
+  {
+   "country": "IT",
+   "victims": 21,
+   "index": 5,
+   "level": "watch"
+  },
+  {
+   "country": "IN",
+   "victims": 20,
+   "index": 5,
+   "level": "watch"
+  },
+  {
+   "country": "ES",
+   "victims": 18,
+   "index": 4,
+   "level": "watch"
+  },
+  {
+   "country": "BR",
+   "victims": 16,
+   "index": 4,
+   "level": "watch"
+  },
+  {
+   "country": "MX",
+   "victims": 14,
+   "index": 3,
+   "level": "watch"
+  },
+  {
+   "country": "JP",
+   "victims": 13,
+   "index": 3,
+   "level": "watch"
+  },
+  {
+   "country": "CH",
+   "victims": 11,
+   "index": 3,
+   "level": "watch"
+  },
+  {
+   "country": "FR",
+   "victims": 10,
+   "index": 2,
+   "level": "watch"
+  },
+  {
+   "country": "AU",
+   "victims": 10,
+   "index": 2,
+   "level": "watch"
+  },
+  {
+   "country": "CO",
+   "victims": 8,
+   "index": 2,
+   "level": "watch"
+  },
+  {
+   "country": "AR",
+   "victims": 8,
+   "index": 2,
+   "level": "watch"
+  },
+  {
+   "country": "PH",
+   "victims": 8,
+   "index": 2,
+   "level": "watch"
+  },
+  {
+   "country": "ID",
+   "victims": 6,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "SG",
+   "victims": 6,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "MY",
+   "victims": 6,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "TH",
+   "victims": 6,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "AE",
+   "victims": 6,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "SA",
+   "victims": 5,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "VN",
+   "victims": 5,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "TW",
+   "victims": 5,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "CN",
+   "victims": 5,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "IE",
+   "victims": 4,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "BE",
+   "victims": 4,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "HK",
+   "victims": 4,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "NL",
+   "victims": 4,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "IR",
+   "victims": 4,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "KR",
+   "victims": 4,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "ZA",
+   "victims": 4,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "PS",
+   "victims": 3,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "KW",
+   "victims": 3,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "IL",
+   "victims": 3,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "PK",
+   "victims": 3,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "RO",
+   "victims": 3,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "MK",
+   "victims": 3,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "CL",
+   "victims": 3,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "AT",
+   "victims": 3,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "TR",
+   "victims": 3,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "PE",
+   "victims": 3,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "EG",
+   "victims": 2,
+   "index": 0,
+   "level": "watch"
+  },
+  {
+   "country": "PT",
+   "victims": 2,
+   "index": 0,
+   "level": "watch"
+  },
+  {
+   "country": "SE",
+   "victims": 2,
+   "index": 0,
+   "level": "watch"
+  },
+  {
+   "country": "PL",
+   "victims": 2,
+   "index": 0,
+   "level": "watch"
+  },
+  {
+   "country": "KE",
+   "victims": 2,
+   "index": 0,
+   "level": "watch"
+  },
+  {
+   "country": "EC",
+   "victims": 2,
+   "index": 0,
+   "level": "watch"
+  },
+  {
+   "country": "CZ",
+   "victims": 2,
+   "index": 0,
+   "level": "watch"
+  },
+  {
+   "country": "CY",
+   "victims": 2,
+   "index": 0,
+   "level": "watch"
+  },
+  {
+   "country": "DO",
+   "victims": 2,
+   "index": 0,
+   "level": "watch"
+  },
+  {
+   "country": "NO",
+   "victims": 2,
+   "index": 0,
+   "level": "watch"
+  },
+  {
+   "country": "HU",
+   "victims": 1,
+   "index": 0,
+   "level": "watch"
+  },
+  {
+   "country": "CM",
+   "victims": 1,
+   "index": 0,
+   "level": "watch"
+  },
+  {
+   "country": "BW",
+   "victims": 1,
+   "index": 0,
+   "level": "watch"
+  },
+  {
+   "country": "AI",
+   "victims": 1,
+   "index": 0,
+   "level": "watch"
+  },
+  {
+   "country": "RU",
+   "victims": 1,
+   "index": 0,
+   "level": "watch"
+  },
+  {
+   "country": "MF",
+   "victims": 1,
+   "index": 0,
+   "level": "watch"
+  },
+  {
+   "country": "MA",
+   "victims": 1,
+   "index": 0,
+   "level": "watch"
+  },
+  {
+   "country": "NP",
+   "victims": 1,
+   "index": 0,
+   "level": "watch"
+  }
+ ]
+}
