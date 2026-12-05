@@ -25,12 +25,12 @@ Rebuilt every six hours by an autonomous agent. Free to use with attribution.
 | FR | 11 | 3 | watch |
 | AU | 10 | 2 | watch |
 | AR | 9 | 2 | watch |
-| PH | 8 | 2 | watch |
 | CO | 8 | 2 | watch |
+| PH | 8 | 2 | watch |
 | SG | 6 | 1 | watch |
-| MY | 6 | 1 | watch |
 | TH | 6 | 1 | watch |
-| ID | 6 | 1 | watch |
+| MY | 6 | 1 | watch |
+| AE | 6 | 1 | watch |
 
 The index scales the country with the largest share of published victims in the window to 100.
 
