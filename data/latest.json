@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-06T08:50:14.422Z",
+ "updated": "2026-12-06T14:50:14.517Z",
  "countries": [
   {
    "country": "US",
-   "victims": 427,
+   "victims": 429,
    "index": 100,
    "level": "critical"
   },
   {
    "country": "GB",
    "victims": 75,
-   "index": 18,
+   "index": 17,
    "level": "watch"
   },
   {
