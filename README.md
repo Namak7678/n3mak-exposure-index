@@ -11,8 +11,8 @@ Rebuilt every six hours by an autonomous agent. Free to use with attribution.
 
 | Country | Published victims | Index | Level |
 |---|---|---|---|
-| US | 427 | 100 | critical |
-| GB | 75 | 18 | watch |
+| US | 429 | 100 | critical |
+| GB | 75 | 17 | watch |
 | CA | 49 | 11 | watch |
 | DE | 41 | 10 | watch |
 | IT | 22 | 5 | watch |
