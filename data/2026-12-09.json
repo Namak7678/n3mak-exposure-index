@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-09T14:50:18.906Z",
+ "updated": "2026-12-09T20:50:20.808Z",
  "countries": [
   {
    "country": "US",
-   "victims": 458,
+   "victims": 459,
    "index": 100,
    "level": "critical"
   },
