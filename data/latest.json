@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-08T20:50:17.202Z",
+ "updated": "2026-12-09T02:50:20.904Z",
  "countries": [
   {
    "country": "US",
-   "victims": 449,
+   "victims": 451,
    "index": 100,
    "level": "critical"
   },
   {
    "country": "GB",
-   "victims": 83,
-   "index": 18,
+   "victims": 84,
+   "index": 19,
    "level": "watch"
   },
   {
    "country": "CA",
-   "victims": 51,
-   "index": 11,
+   "victims": 52,
+   "index": 12,
    "level": "watch"
   },
   {
@@ -32,14 +32,14 @@
    "level": "watch"
   },
   {
-   "country": "IN",
+   "country": "AU",
    "victims": 22,
    "index": 5,
    "level": "watch"
   },
   {
-   "country": "AU",
-   "victims": 21,
+   "country": "IN",
+   "victims": 22,
    "index": 5,
    "level": "watch"
   },
@@ -51,7 +51,7 @@
   },
   {
    "country": "BR",
-   "victims": 16,
+   "victims": 17,
    "index": 4,
    "level": "watch"
   },
@@ -86,6 +86,12 @@
    "level": "watch"
   },
   {
+   "country": "SG",
+   "victims": 8,
+   "index": 2,
+   "level": "watch"
+  },
+  {
    "country": "PH",
    "victims": 8,
    "index": 2,
@@ -98,7 +104,7 @@
    "level": "watch"
   },
   {
-   "country": "SG",
+   "country": "TH",
    "victims": 7,
    "index": 2,
    "level": "watch"
@@ -111,12 +117,6 @@
   },
   {
    "country": "AE",
-   "victims": 7,
-   "index": 2,
-   "level": "watch"
-  },
-  {
-   "country": "TH",
    "victims": 7,
    "index": 2,
    "level": "watch"
@@ -158,6 +158,12 @@
    "level": "watch"
   },
   {
+   "country": "IR",
+   "victims": 5,
+   "index": 1,
+   "level": "watch"
+  },
+  {
    "country": "NL",
    "victims": 5,
    "index": 1,
@@ -182,25 +188,19 @@
    "level": "watch"
   },
   {
-   "country": "HK",
-   "victims": 4,
-   "index": 1,
-   "level": "watch"
-  },
-  {
    "country": "ZA",
    "victims": 4,
    "index": 1,
    "level": "watch"
   },
   {
-   "country": "PK",
+   "country": "HK",
    "victims": 4,
    "index": 1,
    "level": "watch"
   },
   {
-   "country": "IR",
+   "country": "PK",
    "victims": 4,
    "index": 1,
    "level": "watch"
@@ -218,19 +218,13 @@
    "level": "watch"
   },
   {
-   "country": "AT",
-   "victims": 3,
-   "index": 1,
-   "level": "watch"
-  },
-  {
    "country": "KW",
    "victims": 3,
    "index": 1,
    "level": "watch"
   },
   {
-   "country": "CL",
+   "country": "AT",
    "victims": 3,
    "index": 1,
    "level": "watch"
@@ -243,6 +237,12 @@
   },
   {
    "country": "IL",
+   "victims": 3,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "CL",
    "victims": 3,
    "index": 1,
    "level": "watch"
