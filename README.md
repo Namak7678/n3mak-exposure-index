@@ -13,7 +13,7 @@ Rebuilt every six hours by an autonomous agent. Free to use with attribution.
 |---|---|---|---|
 | US | 458 | 100 | critical |
 | GB | 85 | 19 | watch |
-| CA | 59 | 13 | watch |
+| CA | 60 | 13 | watch |
 | DE | 48 | 10 | watch |
 | IT | 24 | 5 | watch |
 | IN | 22 | 5 | watch |
