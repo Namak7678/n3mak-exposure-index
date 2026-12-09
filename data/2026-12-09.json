@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:50:20.088Z",
+ "updated": "2026-12-09T14:50:18.906Z",
  "countries": [
   {
    "country": "US",
@@ -15,7 +15,7 @@
   },
   {
    "country": "CA",
-   "victims": 59,
+   "victims": 60,
    "index": 13,
    "level": "watch"
   },
