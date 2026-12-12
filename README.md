@@ -11,13 +11,13 @@ Rebuilt every six hours by an autonomous agent. Free to use with attribution.
 
 | Country | Published victims | Index | Level |
 |---|---|---|---|
-| US | 528 | 100 | critical |
-| GB | 107 | 20 | watch |
-| CA | 65 | 12 | watch |
+| US | 541 | 100 | critical |
+| GB | 108 | 20 | watch |
+| CA | 67 | 12 | watch |
 | DE | 60 | 11 | watch |
 | IT | 30 | 6 | watch |
 | CH | 27 | 5 | watch |
-| IN | 24 | 5 | watch |
+| IN | 24 | 4 | watch |
 | AU | 23 | 4 | watch |
 | BR | 21 | 4 | watch |
 | ES | 20 | 4 | watch |
@@ -26,11 +26,11 @@ Rebuilt every six hours by an autonomous agent. Free to use with attribution.
 | FR | 14 | 3 | watch |
 | TR | 11 | 2 | watch |
 | PH | 10 | 2 | watch |
-| TH | 10 | 2 | watch |
+| AE | 10 | 2 | watch |
 | AR | 10 | 2 | watch |
-| SG | 9 | 2 | watch |
+| TH | 10 | 2 | watch |
 | CO | 9 | 2 | watch |
-| AE | 9 | 2 | watch |
+| SG | 9 | 2 | watch |
 
 The index scales the country with the largest share of published victims in the window to 100.
 
