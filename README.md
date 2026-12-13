@@ -11,24 +11,24 @@ Rebuilt every six hours by an autonomous agent. Free to use with attribution.
 
 | Country | Published victims | Index | Level |
 |---|---|---|---|
-| US | 544 | 100 | critical |
+| US | 547 | 100 | critical |
 | GB | 109 | 20 | watch |
-| CA | 68 | 13 | watch |
+| CA | 68 | 12 | watch |
 | DE | 61 | 11 | watch |
-| IT | 30 | 6 | watch |
-| CH | 27 | 5 | watch |
+| IT | 30 | 5 | watch |
+| CH | 28 | 5 | watch |
 | IN | 27 | 5 | watch |
 | AU | 23 | 4 | watch |
 | BR | 21 | 4 | watch |
 | ES | 20 | 4 | watch |
-| MX | 17 | 3 | watch |
+| MX | 18 | 3 | watch |
+| FR | 15 | 3 | watch |
 | JP | 15 | 3 | watch |
-| FR | 14 | 3 | watch |
-| AE | 12 | 2 | watch |
+| AE | 13 | 2 | watch |
 | TR | 11 | 2 | watch |
-| AR | 10 | 2 | watch |
-| TH | 10 | 2 | watch |
 | PH | 10 | 2 | watch |
+| TH | 10 | 2 | watch |
+| AR | 10 | 2 | watch |
 | CO | 9 | 2 | watch |
 | SG | 9 | 2 | watch |
 
