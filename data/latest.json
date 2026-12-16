@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-15T21:40:17.009Z",
+ "updated": "2026-12-16T03:40:12.749Z",
  "countries": [
   {
    "country": "US",
-   "victims": 576,
+   "victims": 579,
    "index": 100,
    "level": "critical"
   },
@@ -15,7 +15,7 @@
   },
   {
    "country": "CA",
-   "victims": 70,
+   "victims": 71,
    "index": 12,
    "level": "watch"
   },
@@ -51,7 +51,7 @@
   },
   {
    "country": "BR",
-   "victims": 22,
+   "victims": 23,
    "index": 4,
    "level": "watch"
   },
@@ -63,7 +63,7 @@
   },
   {
    "country": "FR",
-   "victims": 19,
+   "victims": 20,
    "index": 3,
    "level": "watch"
   },
@@ -92,6 +92,12 @@
    "level": "watch"
   },
   {
+   "country": "TH",
+   "victims": 11,
+   "index": 2,
+   "level": "watch"
+  },
+  {
    "country": "TR",
    "victims": 11,
    "index": 2,
@@ -111,12 +117,6 @@
   },
   {
    "country": "AR",
-   "victims": 10,
-   "index": 2,
-   "level": "watch"
-  },
-  {
-   "country": "TH",
    "victims": 10,
    "index": 2,
    "level": "watch"
