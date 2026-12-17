@@ -7,30 +7,30 @@ Rebuilt every six hours by an autonomous agent. Free to use with attribution.
 **Press and method:** https://namak7678.github.io/n3mak-radar/press.html
 **Machine readable:** https://n3mak-bot-n7dx.onrender.com/api/index
 
-## Current reading (2026-12-16)
+## Current reading (2026-12-17)
 
 | Country | Published victims | Index | Level |
 |---|---|---|---|
-| US | 605 | 100 | critical |
-| GB | 112 | 19 | watch |
+| US | 616 | 100 | critical |
+| GB | 119 | 19 | watch |
 | CA | 73 | 12 | watch |
-| DE | 65 | 11 | watch |
-| CH | 37 | 6 | watch |
+| DE | 66 | 11 | watch |
+| CH | 38 | 6 | watch |
 | IT | 35 | 6 | watch |
 | IN | 28 | 5 | watch |
-| BR | 24 | 4 | watch |
-| AU | 24 | 4 | watch |
+| BR | 26 | 4 | watch |
+| AU | 25 | 4 | watch |
 | ES | 21 | 3 | watch |
 | FR | 20 | 3 | watch |
 | MX | 20 | 3 | watch |
+| AE | 19 | 3 | watch |
 | JP | 16 | 3 | watch |
-| AE | 16 | 3 | watch |
 | PH | 12 | 2 | watch |
-| TR | 11 | 2 | watch |
-| TH | 11 | 2 | watch |
+| TR | 12 | 2 | watch |
 | RU | 11 | 2 | watch |
-| AR | 10 | 2 | watch |
+| TH | 11 | 2 | watch |
 | KR | 10 | 2 | watch |
+| AR | 10 | 2 | watch |
 
 The index scales the country with the largest share of published victims in the window to 100.
 
