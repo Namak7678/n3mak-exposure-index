@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-17T09:40:18.849Z",
+ "updated": "2026-12-17T15:40:15.961Z",
  "countries": [
   {
    "country": "US",
-   "victims": 660,
+   "victims": 662,
    "index": 100,
    "level": "critical"
   },
@@ -16,7 +16,7 @@
   {
    "country": "CA",
    "victims": 76,
-   "index": 12,
+   "index": 11,
    "level": "watch"
   },
   {
@@ -57,7 +57,7 @@
   },
   {
    "country": "FR",
-   "victims": 22,
+   "victims": 23,
    "index": 3,
    "level": "watch"
   },
@@ -69,7 +69,7 @@
   },
   {
    "country": "ES",
-   "victims": 21,
+   "victims": 22,
    "index": 3,
    "level": "watch"
   },
@@ -87,7 +87,7 @@
   },
   {
    "country": "PH",
-   "victims": 12,
+   "victims": 13,
    "index": 2,
    "level": "watch"
   },
@@ -110,7 +110,7 @@
    "level": "watch"
   },
   {
-   "country": "CO",
+   "country": "KR",
    "victims": 10,
    "index": 2,
    "level": "watch"
@@ -122,7 +122,7 @@
    "level": "watch"
   },
   {
-   "country": "KR",
+   "country": "CO",
    "victims": 10,
    "index": 2,
    "level": "watch"
@@ -170,25 +170,7 @@
    "level": "watch"
   },
   {
-   "country": "BE",
-   "victims": 6,
-   "index": 1,
-   "level": "watch"
-  },
-  {
-   "country": "TW",
-   "victims": 6,
-   "index": 1,
-   "level": "watch"
-  },
-  {
    "country": "IL",
-   "victims": 6,
-   "index": 1,
-   "level": "watch"
-  },
-  {
-   "country": "ZA",
    "victims": 6,
    "index": 1,
    "level": "watch"
@@ -200,7 +182,25 @@
    "level": "watch"
   },
   {
-   "country": "IR",
+   "country": "TW",
+   "victims": 6,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "ZA",
+   "victims": 6,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "BE",
+   "victims": 6,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "PT",
    "victims": 5,
    "index": 1,
    "level": "watch"
@@ -212,13 +212,19 @@
    "level": "watch"
   },
   {
-   "country": "PT",
+   "country": "IR",
    "victims": 5,
    "index": 1,
    "level": "watch"
   },
   {
    "country": "PK",
+   "victims": 4,
+   "index": 1,
+   "level": "watch"
+  },
+  {
+   "country": "CL",
    "victims": 4,
    "index": 1,
    "level": "watch"
@@ -236,13 +242,13 @@
    "level": "watch"
   },
   {
-   "country": "AT",
+   "country": "KW",
    "victims": 4,
    "index": 1,
    "level": "watch"
   },
   {
-   "country": "CL",
+   "country": "AT",
    "victims": 4,
    "index": 1,
    "level": "watch"
@@ -254,9 +260,39 @@
    "level": "watch"
   },
   {
-   "country": "KW",
-   "victims": 4,
-   "index": 1,
+   "country": "SE",
+   "victims": 3,
+   "index": 0,
+   "level": "watch"
+  },
+  {
+   "country": "CZ",
+   "victims": 3,
+   "index": 0,
+   "level": "watch"
+  },
+  {
+   "country": "PS",
+   "victims": 3,
+   "index": 0,
+   "level": "watch"
+  },
+  {
+   "country": "PE",
+   "victims": 3,
+   "index": 0,
+   "level": "watch"
+  },
+  {
+   "country": "GR",
+   "victims": 3,
+   "index": 0,
+   "level": "watch"
+  },
+  {
+   "country": "DO",
+   "victims": 3,
+   "index": 0,
    "level": "watch"
   },
   {
@@ -278,49 +314,13 @@
    "level": "watch"
   },
   {
-   "country": "GR",
-   "victims": 3,
-   "index": 0,
-   "level": "watch"
-  },
-  {
    "country": "KE",
    "victims": 3,
    "index": 0,
    "level": "watch"
   },
   {
-   "country": "DO",
-   "victims": 3,
-   "index": 0,
-   "level": "watch"
-  },
-  {
-   "country": "PE",
-   "victims": 3,
-   "index": 0,
-   "level": "watch"
-  },
-  {
-   "country": "PS",
-   "victims": 3,
-   "index": 0,
-   "level": "watch"
-  },
-  {
-   "country": "CZ",
-   "victims": 3,
-   "index": 0,
-   "level": "watch"
-  },
-  {
-   "country": "PL",
-   "victims": 2,
-   "index": 0,
-   "level": "watch"
-  },
-  {
-   "country": "CY",
+   "country": "NZ",
    "victims": 2,
    "index": 0,
    "level": "watch"
@@ -332,7 +332,7 @@
    "level": "watch"
   },
   {
-   "country": "NZ",
+   "country": "CY",
    "victims": 2,
    "index": 0,
    "level": "watch"
@@ -344,7 +344,7 @@
    "level": "watch"
   },
   {
-   "country": "SE",
+   "country": "PL",
    "victims": 2,
    "index": 0,
    "level": "watch"
