@@ -18,18 +18,18 @@ Rebuilt every six hours by an autonomous agent. Free to use with attribution.
 | CH | 40 | 6 | watch |
 | IT | 37 | 5 | watch |
 | AU | 30 | 4 | watch |
+| BR | 30 | 4 | watch |
 | IN | 30 | 4 | watch |
-| BR | 29 | 4 | watch |
 | FR | 23 | 3 | watch |
+| ES | 23 | 3 | watch |
 | MX | 22 | 3 | watch |
-| ES | 22 | 3 | watch |
 | AE | 21 | 3 | watch |
 | JP | 16 | 2 | watch |
-| PH | 13 | 2 | watch |
+| PH | 14 | 2 | watch |
 | TR | 12 | 2 | watch |
 | RU | 12 | 2 | watch |
 | TH | 11 | 2 | watch |
-| CO | 10 | 1 | watch |
+| SG | 10 | 1 | watch |
 | AR | 10 | 1 | watch |
 
 The index scales the country with the largest share of published victims in the window to 100.
