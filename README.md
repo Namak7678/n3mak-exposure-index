@@ -13,10 +13,10 @@ Rebuilt every six hours by an autonomous agent. Free to use with attribution.
 |---|---|---|---|
 | US | 680 | 100 | critical |
 | GB | 130 | 19 | watch |
-| CA | 76 | 11 | watch |
+| CA | 77 | 11 | watch |
 | DE | 69 | 10 | watch |
 | CH | 40 | 6 | watch |
-| IT | 37 | 5 | watch |
+| IT | 38 | 6 | watch |
 | BR | 32 | 5 | watch |
 | AU | 30 | 4 | watch |
 | IN | 30 | 4 | watch |
@@ -25,7 +25,7 @@ Rebuilt every six hours by an autonomous agent. Free to use with attribution.
 | MX | 22 | 3 | watch |
 | AE | 21 | 3 | watch |
 | JP | 16 | 2 | watch |
-| PH | 14 | 2 | watch |
+| PH | 15 | 2 | watch |
 | TR | 12 | 2 | watch |
 | RU | 12 | 2 | watch |
 | TH | 11 | 2 | watch |
