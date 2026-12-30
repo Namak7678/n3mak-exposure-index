@@ -1,0 +1,179 @@
+{
+ "updated": "2026-12-30T21:56:00.720Z",
+ "countries": [
+  {
+   "country": "US",
+   "victims": 44,
+   "index": 100,
+   "level": "critical"
+  },
+  {
+   "country": "ES",
+   "victims": 4,
+   "index": 9,
+   "level": "watch"
+  },
+  {
+   "country": "IT",
+   "victims": 4,
+   "index": 9,
+   "level": "watch"
+  },
+  {
+   "country": "TW",
+   "victims": 3,
+   "index": 7,
+   "level": "watch"
+  },
+  {
+   "country": "CA",
+   "victims": 3,
+   "index": 7,
+   "level": "watch"
+  },
+  {
+   "country": "FR",
+   "victims": 3,
+   "index": 7,
+   "level": "watch"
+  },
+  {
+   "country": "GB",
+   "victims": 2,
+   "index": 5,
+   "level": "watch"
+  },
+  {
+   "country": "JP",
+   "victims": 2,
+   "index": 5,
+   "level": "watch"
+  },
+  {
+   "country": "IN",
+   "victims": 2,
+   "index": 5,
+   "level": "watch"
+  },
+  {
+   "country": "DE",
+   "victims": 2,
+   "index": 5,
+   "level": "watch"
+  },
+  {
+   "country": "AT",
+   "victims": 2,
+   "index": 5,
+   "level": "watch"
+  },
+  {
+   "country": "KH",
+   "victims": 2,
+   "index": 5,
+   "level": "watch"
+  },
+  {
+   "country": "NG",
+   "victims": 1,
+   "index": 2,
+   "level": "watch"
+  },
+  {
+   "country": "NO",
+   "victims": 1,
+   "index": 2,
+   "level": "watch"
+  },
+  {
+   "country": "CR",
+   "victims": 1,
+   "index": 2,
+   "level": "watch"
+  },
+  {
+   "country": "GR",
+   "victims": 1,
+   "index": 2,
+   "level": "watch"
+  },
+  {
+   "country": "MM",
+   "victims": 1,
+   "index": 2,
+   "level": "watch"
+  },
+  {
+   "country": "CO",
+   "victims": 1,
+   "index": 2,
+   "level": "watch"
+  },
+  {
+   "country": "CZ",
+   "victims": 1,
+   "index": 2,
+   "level": "watch"
+  },
+  {
+   "country": "KR",
+   "victims": 1,
+   "index": 2,
+   "level": "watch"
+  },
+  {
+   "country": "AU",
+   "victims": 1,
+   "index": 2,
+   "level": "watch"
+  },
+  {
+   "country": "CL",
+   "victims": 1,
+   "index": 2,
+   "level": "watch"
+  },
+  {
+   "country": "CN",
+   "victims": 1,
+   "index": 2,
+   "level": "watch"
+  },
+  {
+   "country": "BR",
+   "victims": 1,
+   "index": 2,
+   "level": "watch"
+  },
+  {
+   "country": "EG",
+   "victims": 1,
+   "index": 2,
+   "level": "watch"
+  },
+  {
+   "country": "TT",
+   "victims": 1,
+   "index": 2,
+   "level": "watch"
+  },
+  {
+   "country": "MX",
+   "victims": 1,
+   "index": 2,
+   "level": "watch"
+  },
+  {
+   "country": "ZA",
+   "victims": 1,
+   "index": 2,
+   "level": "watch"
+  },
+  {
+   "country": "PT",
+   "victims": 1,
+   "index": 2,
+   "level": "watch"
+  }
+ ]
+}
