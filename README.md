@@ -7,7 +7,7 @@ Rebuilt every six hours by an autonomous agent. Free to use with attribution.
 **Press and method:** https://namak7678.github.io/n3mak-radar/press.html
 **Machine readable:** https://n3mak-bot-n7dx.onrender.com/api/index
 
-## Current reading (2026-12-30)
+## Current reading (2026-12-31)
 
 | Country | Published victims | Index | Level |
 |---|---|---|---|
