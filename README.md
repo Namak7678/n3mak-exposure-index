@@ -7,11 +7,11 @@ Rebuilt every six hours by an autonomous agent. Free to use with attribution.
 **Press and method:** https://namak7678.github.io/n3mak-radar/press.html
 **Machine readable:** https://n3mak-bot-n7dx.onrender.com/api/index
 
-## Current reading (2026-12-31)
+## Current reading (2027-01-01)
 
 | Country | Published victims | Index | Level |
 |---|---|---|---|
-| US | 49 | 100 | critical |
+| US | 50 | 100 | critical |
 | DE | 5 | 10 | watch |
 | ES | 4 | 8 | watch |
 | IT | 4 | 8 | watch |
