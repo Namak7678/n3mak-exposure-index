@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:53:42.224Z",
+ "updated": "2027-01-02T00:52:26.672Z",
  "countries": [
   {
    "country": "US",
@@ -68,19 +68,19 @@
    "level": "watch"
   },
   {
-   "country": "AT",
-   "victims": 2,
-   "index": 4,
-   "level": "watch"
-  },
-  {
    "country": "KH",
-   "victims": 2,
-   "index": 4,
+   "victims": 3,
+   "index": 5,
    "level": "watch"
   },
   {
    "country": "GB",
+   "victims": 2,
+   "index": 4,
+   "level": "watch"
+  },
+  {
+   "country": "AT",
    "victims": 2,
    "index": 4,
    "level": "watch"
