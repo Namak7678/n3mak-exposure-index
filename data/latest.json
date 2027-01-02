@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-02T06:52:27.400Z",
+ "updated": "2027-01-02T12:52:26.923Z",
  "countries": [
   {
    "country": "US",
-   "victims": 58,
+   "victims": 59,
    "index": 100,
    "level": "critical"
   },
@@ -14,15 +14,15 @@
    "level": "watch"
   },
   {
-   "country": "ES",
-   "victims": 5,
-   "index": 9,
+   "country": "IT",
+   "victims": 6,
+   "index": 10,
    "level": "watch"
   },
   {
-   "country": "IT",
+   "country": "ES",
    "victims": 5,
-   "index": 9,
+   "index": 8,
    "level": "watch"
   },
   {
@@ -32,19 +32,25 @@
    "level": "watch"
   },
   {
-   "country": "BR",
+   "country": "AU",
+   "victims": 3,
+   "index": 5,
+   "level": "watch"
+  },
+  {
+   "country": "GB",
+   "victims": 3,
+   "index": 5,
+   "level": "watch"
+  },
+  {
+   "country": "IN",
    "victims": 3,
    "index": 5,
    "level": "watch"
   },
   {
    "country": "JP",
-   "victims": 3,
-   "index": 5,
-   "level": "watch"
-  },
-  {
-   "country": "AU",
    "victims": 3,
    "index": 5,
    "level": "watch"
@@ -62,7 +68,7 @@
    "level": "watch"
   },
   {
-   "country": "IN",
+   "country": "BR",
    "victims": 3,
    "index": 5,
    "level": "watch"
@@ -71,12 +77,6 @@
    "country": "KH",
    "victims": 3,
    "index": 5,
-   "level": "watch"
-  },
-  {
-   "country": "AT",
-   "victims": 2,
-   "index": 3,
    "level": "watch"
   },
   {
@@ -92,9 +92,15 @@
    "level": "watch"
   },
   {
-   "country": "GB",
+   "country": "AT",
    "victims": 2,
    "index": 3,
+   "level": "watch"
+  },
+  {
+   "country": "CR",
+   "victims": 1,
+   "index": 2,
    "level": "watch"
   },
   {
@@ -123,6 +129,12 @@
   },
   {
    "country": "CL",
+   "victims": 1,
+   "index": 2,
+   "level": "watch"
+  },
+  {
+   "country": "MC",
    "victims": 1,
    "index": 2,
    "level": "watch"
@@ -189,12 +201,6 @@
   },
   {
    "country": "NG",
-   "victims": 1,
-   "index": 2,
-   "level": "watch"
-  },
-  {
-   "country": "CR",
    "victims": 1,
    "index": 2,
    "level": "watch"
